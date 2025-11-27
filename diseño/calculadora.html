@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora Web</title>
+  <link rel="stylesheet" href="calculador.css" />
+  <script src="diseño.js"defer></script>
+</head>
+<body>
+  <div class="calc" role="application" aria-label="Calculadora">
+    <div class="screen" id="screen" aria-live="polite">
+      <div class="expr" id="expr">&nbsp;</div>
+      <div class="value" id="value">0</div>
+    </div>
+
+    <div class="buttons">
+      <button onclick="press('(')" aria-label="abre paréntesis">(</button>
+      <button onclick="press(')')" aria-label="cierra paréntesis">)</button>
+      <button onclick="press('CE')" aria-label="borrar entrada">CE</button>
+      <button onclick="press('C')" aria-label="borrar todo">C</button>
+
+      <button onclick="press('7')">7</button>
+      <button onclick="press('8')">8</button>
+      <button onclick="press('9')">9</button>
+      <button class="op" onclick="press('/')" aria-label="dividir">÷</button>
+
+      <button onclick="press('4')">4</button>
+      <button onclick="press('5')">5</button>
+      <button onclick="press('6')">6</button>
+      <button class="op" onclick="press('*')" aria-label="multiplicar">×</button>
+
+      <button onclick="press('1')">1</button>
+      <button onclick="press('2')">2</button>
+      <button onclick="press('3')">3</button>
+      <button class="op" onclick="press('-')" aria-label="menos">−</button>
+
+      <button onclick="press('0')">0</button>
+      <button onclick="press('.')">.</button>
+      <button onclick="press('back')" aria-label="retroceso">⌫</button>
+      <button class="accent" onclick="press('=')" aria-label="igual">=</button>
+    </div>
+
+    <footer>Soporta teclado: números, + - * / . Enter(=) Backspace. Diseño responsive.</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
